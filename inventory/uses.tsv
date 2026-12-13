@@ -1,0 +1,1067 @@
+story_id	class	kind	sector	entry_point
+1	government by request	press office	government: city	San Francisco Municipal Transportation Agency press office
+1	government record	system	government: state	California Legislative Information
+1	government record	agency website	government: city	San Francisco Municipal Transportation Agency website
+1	interview	interview	individual	
+1	interview	interview	expert	
+1	interview	interview	individual	
+1	interview	interview	individual	
+1	non-government record	social media post	individual	
+1	own earlier coverage	own earlier coverage	news outlet	
+6	government by request	press office	government: city	San Francisco Public Works press office
+6	government record	agency website	government: city	San Francisco Board of Supervisors website
+6	government record	agency website	government: city	San Francisco Public Works website
+6	interview	interview	news outlet	
+6	interview	interview	news outlet	
+6	interview	interview	news outlet	
+6	interview	interview	individual	
+6	interview	interview	expert	
+6	interview	interview	individual	
+6	interview	interview	news outlet	
+6	interview	interview	news outlet	
+6	interview	interview	news outlet	
+6	interview	interview	company	
+6	news report	news report	news outlet	
+6	non-government record	web page	news outlet	
+6	observation	observation	news outlet	
+6	own earlier coverage	own earlier coverage	news outlet	
+19	government by request	press office	government: city	Office of the Mayor of San Francisco press office
+19	government record	system	government: state	California Legislative Information
+19	government record	agency website	government: federal	U.S. Citizenship and Immigration Services website
+19	government, unidentifiable	unidentifiable	government: city	unidentifiable: City and County of San Francisco
+19	government, unidentifiable	unidentifiable	government: city	unidentifiable: Not stated in the story
+19	interview	interview	company	
+19	interview	interview	individual	
+19	interview	interview	individual	
+19	interview	interview	expert	
+19	interview	interview	individual	
+19	interview	interview	individual	
+19	interview	interview	individual	
+19	news report	news report	news outlet	
+19	news report	news report	news outlet	
+19	news report	news report	news outlet	
+19	news report	news report	news outlet	
+19	observation	observation	news outlet	
+19	own earlier coverage	own earlier coverage	news outlet	
+23	government record	agency website	government: city	San Francisco Department of Public Health website
+23	news report	news report	news outlet	
+23	news report	news report	news outlet	
+23	non-government record	report or document	nonprofit or community group	
+23	non-government record	report or document	nonprofit or community group	
+23	own earlier coverage	own earlier coverage	news outlet	
+23	private material	internal record	government: city	
+38	interview	interview	union or professional association	
+38	interview	interview	individual	
+38	interview	interview	individual	
+38	interview	interview	individual	
+38	interview	interview	individual	
+38	interview	interview	individual	
+38	interview	interview	union or professional association	
+38	news report	news report	news outlet	
+38	non-government record	report or document	union or professional association	
+38	non-government record	social media post	individual	
+38	non-government record	report or document	nonprofit or community group	
+38	observation	observation	news outlet	
+38	own earlier coverage	own earlier coverage	news outlet	
+42	government by request	press office	government: city	San Francisco Municipal Transportation Agency press office
+42	government record	meetings	government: city	San Francisco Municipal Transportation Agency Board of Directors meetings
+47	interview	interview	company	
+47	interview	interview	company	
+47	interview	interview	company	
+47	own earlier coverage	own earlier coverage	news outlet	
+48	government record	agency website	government: city	San Francisco Department of Elections website
+48	interview	interview	company	
+48	interview	interview	individual	
+48	non-government record	web page	company	
+48	non-government record	social media post	individual	
+48	non-government record	social media post	nonprofit or community group	
+48	own earlier coverage	own earlier coverage	news outlet	
+70	government by request	press office	government: city	San Francisco Veterans Affairs Commission press office
+70	government by request	press office	government: federal	U.S. Department of Veterans Affairs press office
+70	government record	court	government: federal	Supreme Court of the United States
+70	government record	agency website	government: federal	U.S. Department of Veterans Affairs website
+70	government record	court	government: federal	U.S. District Court for the Northern District of California
+70	government record	agency website	government: federal	U.S. Government Accountability Office website
+70	interview	interview	individual	
+70	interview	interview	individual	
+70	interview	interview	individual	
+70	interview	interview	union or professional association	
+70	interview	interview	expert	
+70	news report	news report	news outlet	
+70	news report	news report	news outlet	
+70	news report	news report	news outlet	
+70	news report	news report	news outlet	
+70	non-government record	study	university or research body	
+70	non-government record	web page	union or professional association	
+70	non-government record	study	nonprofit or community group	
+70	non-government record	study	university or research body	
+70	non-government record	web page	nonprofit or community group	
+72	government by request	press office	government: state	California Highway Patrol press office
+72	government by request	press office	government: state	Office of the Governor of California press office
+72	government by request	press office	government: other local	Office of the Mayor of Oakland press office
+72	government by request	press office	government: city	Office of the Mayor of San Francisco press office
+72	government by request	press office	government: federal	U.S. Department of Homeland Security press office
+72	government record	system	government: federal	Donald J. Trump on Truth Social
+72	government record	system	government: other local	Mayor of San Jose on X
+72	interview	interview	individual	
+72	interview	interview	individual	
+72	interview	interview	individual	
+72	interview	interview	nonprofit or community group	
+72	interview	interview	individual	
+72	interview	interview	individual	
+72	interview	interview	individual	
+72	observation	observation	news outlet	
+72	own earlier coverage	own earlier coverage	news outlet	
+76	government by request	records request	government: federal	Lawrence Berkeley National Laboratory records requests
+76	government by request	records request	government: federal	National Archives and Records Administration records requests
+76	government by request	press office	government: federal	Naval Facilities Engineering Systems Command press office
+76	government by request	press office	government: city	Office of the Mayor of San Francisco press office
+76	government by request	press office	government: federal	Office of U.S. Representative Nancy Pelosi press office
+76	government by request	records request	government: federal	U.S. Army records requests
+76	government by request	records request	government: federal	U.S. Department of Defense records requests
+76	government by request	press office	government: federal	U.S. Navy press office
+76	government by request	records request	government: federal	U.S. Navy records requests
+76	government by request	records request	government: federal	U.S. Nuclear Regulatory Commission records requests
+76	government record	system	government: federal	Defense Technical Information Center
+76	government record	system	government: federal	DOE OpenNet
+76	government record	agency website	government: city	Office of Community Investment and Infrastructure website
+76	government record	meetings	government: city	San Francisco Board of Supervisors meetings
+76	government record	agency website	government: federal	U.S. Environmental Protection Agency website
+76	government, unidentifiable	unidentifiable	government: city	unidentifiable: City and County of San Francisco
+76	government, unidentifiable	unidentifiable	government: federal	unidentifiable: Defense Nuclear Agency
+76	government, unidentifiable	unidentifiable	government: federal	unidentifiable: U.S. federal court
+76	interview	interview	individual	
+76	interview	interview	expert	
+76	interview	interview	expert	
+76	interview	interview	individual	
+76	interview	interview	expert	
+76	interview	interview	individual	
+76	news report	news report	news outlet	
+76	news report	news report	news outlet	
+76	news report	news report	news outlet	
+76	news report	news report	news outlet	
+76	news report	news report	news outlet	
+76	news report	news report	news outlet	
+76	non-government record	study	union or professional association	
+76	non-government record	report or document	expert	
+76	non-government record	report or document	expert	
+76	non-government record	web page	other	
+76	observation	observation	news outlet	
+76	own analysis	own analysis	news outlet	
+76	own earlier coverage	own earlier coverage	news outlet	
+77	government by request	press office	government: other local	San Francisco Bay Area Rapid Transit District press office
+77	government record	agency website	government: other local	San Francisco Bay Area Rapid Transit District website
+77	interview	interview	nonprofit or community group	
+77	interview	interview	individual	
+77	interview	interview	individual	
+77	non-government record	web page	nonprofit or community group	
+77	non-government record	web page	individual	
+77	non-government record	web page	nonprofit or community group	
+77	non-government record	web page	company	
+77	non-government record	social media post	individual	
+77	non-government record	social media post	individual	
+77	non-government record	web page	other	
+78	government by request	press office	government: federal	National Institute on Drug Abuse press office
+78	government record	agency website	government: city	Zuckerberg San Francisco General Hospital website
+78	government, unidentifiable	unidentifiable	government: city	unidentifiable: City and County of San Francisco
+78	interview	interview	public employee	
+78	interview	interview	individual	
+78	interview	interview	expert	
+78	interview	interview	expert	
+78	interview	interview	expert	
+78	observation	observation	news outlet	
+78	private material	private material	individual	
+88	government by request	press office	government: federal	Executive Office for Immigration Review press office
+88	government record	system	government: federal	Congress.gov
+88	government record	system	government: federal	Donald J. Trump on Truth Social
+88	government record	agency website	government: federal	Executive Office for Immigration Review website
+88	government record	court	government: federal	Supreme Court of the United States
+88	government record	agency website	government: federal	U.S. Citizenship and Immigration Services website
+88	government record	agency website	government: federal	U.S. Department of Homeland Security website
+88	government record	court	government: federal	U.S. District Court for the Northern District of California
+88	government record	agency website	government: federal	U.S. Immigration and Customs Enforcement website
+88	interview	interview	nonprofit or community group	
+88	interview	interview	expert	
+88	interview	interview	individual	
+88	interview	interview	individual	
+88	news report	news report	news outlet	
+88	news report	news report	news outlet	
+88	news report	news report	news outlet	
+88	non-government record	dataset	university or research body	
+88	non-government record	study	university or research body	
+88	observation	observation	news outlet	
+88	own analysis	own analysis	news outlet	
+88	own earlier coverage	own earlier coverage	news outlet	
+93	interview	interview	individual	
+93	interview	interview	individual	
+93	interview	interview	company	
+93	interview	interview	individual	
+93	interview	interview	individual	
+93	interview	interview	individual	
+93	interview	interview	individual	
+93	news report	news report	news outlet	
+93	news report	news report	news outlet	
+93	news report	news report	news outlet	
+93	news report	news report	news outlet	
+93	news report	news report	news outlet	
+93	news report	news report	news outlet	
+93	non-government record	web page	company	
+93	non-government record	web page	company	
+93	non-government record	web page	company	
+93	non-government record	web page	company	
+93	non-government record	web page	university or research body	
+93	non-government record	web page	other	
+93	non-government record	web page	company	
+93	observation	observation	news outlet	
+93	own earlier coverage	own earlier coverage	news outlet	
+100	interview	interview	individual	
+100	interview	interview	individual	
+100	non-government record	report or document	other	
+100	observation	observation	news outlet	
+100	own earlier coverage	own earlier coverage	news outlet	
+105	government by request	press office	government: city	Office of Supervisor Jackie Fielder press office
+105	government by request	press office	government: city	Office of the Mayor of San Francisco press office
+105	government record	system	government: state	California Legislative Information
+105	government record	system	government: city	San Francisco Board of Supervisors legislation (Legistar)
+105	government, unidentifiable	unidentifiable	government: city	unidentifiable: City and County of San Francisco
+105	interview	interview	company	
+105	interview	interview	company	
+105	interview	interview	individual	
+105	interview	interview	individual	
+105	interview	interview	company	
+105	interview	interview	individual	
+105	interview	interview	individual	
+105	interview	interview	individual	
+105	observation	observation	news outlet	
+105	own earlier coverage	own earlier coverage	news outlet	
+109	government by request	press office	government: city	San Francisco Municipal Transportation Agency press office
+109	government record	system	government: city	San Francisco Board of Supervisors legislation (Legistar)
+109	government record	agency website	government: city	San Francisco Municipal Transportation Agency website
+109	interview	interview	public employee	
+109	non-government record	web page	individual	
+109	own earlier coverage	own earlier coverage	news outlet	
+109	private material	internal record	government: city	
+112	foreign government record	web page	government: federal	
+112	foreign government record	web page	government: federal	
+112	government by request	records request	government: federal	U.S. Immigration and Customs Enforcement records requests
+112	government record	court	government: federal	San Francisco Immigration Court
+112	government record	agency website	government: federal	U.S. Citizenship and Immigration Services website
+112	government, unidentifiable	unidentifiable	government: federal	unidentifiable: U.S. federal court
+112	interview	interview	nonprofit or community group	
+112	interview	interview	nonprofit or community group	
+112	interview	interview	company	
+112	interview	interview	nonprofit or community group	
+112	interview	interview	expert	
+112	interview	interview	nonprofit or community group	
+112	interview	interview	individual	
+112	interview	interview	individual	
+112	interview	interview	individual	
+112	interview	interview	nonprofit or community group	
+112	interview	interview	individual	
+112	news report	news report	news outlet	
+112	news report	news report	nonprofit or community group	
+112	news report	news report	news outlet	
+112	news report	news report	news outlet	
+112	news report	news report	news outlet	
+112	news report	news report	news outlet	
+112	news report	news report	news outlet	
+112	news report	news report	news outlet	
+112	news report	news report	news outlet	
+112	news report	news report	news outlet	
+112	news report	news report	news outlet	
+112	non-government record	web page	nonprofit or community group	
+112	non-government record	web page	nonprofit or community group	
+112	non-government record	social media post	other	
+112	non-government record	report or document	other	
+112	non-government record	web page	other	
+112	non-government record	report or document	nonprofit or community group	
+112	non-government record	web page	company	
+112	non-government record	web page	university or research body	
+112	non-government record	dataset	university or research body	
+112	non-government record	web page	university or research body	
+112	non-government record	report or document	other	
+112	non-government record	report or document	other	
+112	non-government record	report or document	nonprofit or community group	
+112	non-government record	web page	other	
+112	observation	observation	news outlet	
+112	own earlier coverage	own earlier coverage	news outlet	
+121	government by request	records request	government: city	San Francisco Department of Public Health records requests
+121	government record	system	government: federal	Congress.gov
+121	interview	interview	individual	
+121	interview	interview	individual	
+121	interview	interview	company	
+121	news report	news report	news outlet	
+121	news report	news report	news outlet	
+121	non-government record	web page	company	
+121	observation	observation	news outlet	
+121	own earlier coverage	own earlier coverage	news outlet	
+126	government by request	press office	government: state	California Department of Finance press office
+126	government by request	records request	government: federal	Social Security Administration records requests
+126	government record	agency website	government: state	California Department of Finance website
+126	government record	agency website	government: state	California Department of Health Care Services website
+126	government record	system	government: federal	Congress.gov
+126	government record	agency website	government: federal	Congressional Budget Office website
+126	government record	system	government: federal	Donald J. Trump on Truth Social
+126	government record	system	government: federal	Federal Register
+126	interview	statement	government: state	
+126	interview	interview	expert	
+126	interview	interview	expert	
+126	interview	interview	individual	
+126	interview	interview	expert	
+126	non-government record	web page	other	
+126	non-government record	report or document	nonprofit or community group	
+126	non-government record	web page	nonprofit or community group	
+126	non-government record	web page	nonprofit or community group	
+126	non-government record	dataset	nonprofit or community group	
+126	observation	observation	news outlet	
+126	own earlier coverage	own earlier coverage	news outlet	
+131	interview	interview	individual	
+131	interview	interview	individual	
+131	interview	interview	company	
+131	interview	interview	individual	
+131	non-government record	web page	company	
+131	observation	observation	news outlet	
+134	government by request	records request	government: city	San Francisco Board of Supervisors records requests
+134	government by request	records request	government: city	San Francisco Department of Homelessness and Supportive Housing records requests
+134	government by request	press office	government: city	San Francisco Municipal Transportation Agency press office
+134	government by request	records request	government: city	San Francisco Municipal Transportation Agency records requests
+134	government by request	records request	government: city	San Francisco Office of the City Attorney records requests
+134	government by request	records request	government: city	San Francisco Public Works records requests
+134	government record	system	government: city	American Legal Publishing San Francisco municipal codes
+134	government record	court	government: state	California Court of Appeal, First Appellate District
+134	government record	agency website	government: city	Office of the Mayor of San Francisco website
+134	government record	system	government: city	San Francisco Board of Supervisors legislation (Legistar)
+134	government record	meetings	government: city	San Francisco Board of Supervisors meetings
+134	government record	agency website	government: city	San Francisco Board of Supervisors website
+134	government record	agency website	government: city	San Francisco Department of Homelessness and Supportive Housing website
+134	government record	meetings	government: city	San Francisco Municipal Transportation Agency Board of Directors meetings
+134	government record	agency website	government: city	San Francisco Municipal Transportation Agency website
+134	government, unidentifiable	unidentifiable	government: city	unidentifiable: City and County of San Francisco
+134	interview	interview	individual	
+134	interview	interview	individual	
+134	interview	interview	individual	
+134	interview	interview	individual	
+134	interview	interview	individual	
+134	interview	interview	individual	
+134	interview	interview	individual	
+134	interview	interview	individual	
+134	interview	statement	government: city	
+134	interview	interview	nonprofit or community group	
+134	interview	interview	individual	
+134	interview	interview	individual	
+134	news report	news report	news outlet	
+134	news report	news report	news outlet	
+134	non-government record	social media post	nonprofit or community group	
+134	observation	observation	news outlet	
+134	own earlier coverage	own earlier coverage	news outlet	
+134	private material	internal record	government: city	
+152	government record	agency website	government: state	California Department of Public Health website
+152	government record	agency website	government: state	California Division of Occupational Safety and Health website
+152	government record	meetings	government: state	California Occupational Safety and Health Standards Board meetings
+152	government record	agency website	government: state	California Occupational Safety and Health Standards Board website
+152	government record	court	government: other local	Superior Court of California, County of Los Angeles
+152	government record	meetings	government: federal	U.S. House Committee on the Judiciary meetings
+152	government, unidentifiable	unidentifiable	government: state	unidentifiable: California state courts (court not named)
+152	interview	interview	expert	
+152	interview	interview	company	
+152	interview	interview	company	
+152	interview	interview	company	
+152	interview	interview	individual	
+152	interview	interview	expert	
+152	news report	news report	news outlet	
+152	non-government record	report or document	union or professional association	
+152	non-government record	report or document	company	
+152	non-government record	study	other	
+155	interview	interview	individual	
+155	news report	news report	news outlet	
+155	news report	news report	news outlet	
+155	news report	news report	news outlet	
+155	non-government record	web page	company	
+155	non-government record	web page	other	
+155	non-government record	web page	company	
+155	non-government record	web page	religious body	
+155	non-government record	web page	other	
+155	non-government record	web page	individual	
+155	non-government record	social media post	other	
+155	non-government record	web page	other	
+156	government by request	press office	government: state	California Department of Corrections and Rehabilitation press office
+156	government by request	records request	government: state	California Department of Corrections and Rehabilitation records requests
+156	government by request	press office	government: other local	Daly City Police Department press office
+156	government by request	records request	government: other local	Daly City Police Department records requests
+156	government by request	records request	government: city	San Francisco Police Department records requests
+156	government by request	records request	government: state	San Francisco State University Police Department records requests
+156	government record	system	government: state	California Legislative Information
+156	government record	agency website	government: state	Office of the Governor of California website
+156	government record	court	government: city	San Francisco Superior Court
+156	interview	interview	public employee	
+156	interview	interview	public employee	
+159	interview	interview	individual	
+159	interview	interview	individual	
+159	interview	interview	individual	
+159	interview	interview	individual	
+159	interview	interview	company	
+159	non-government record	report or document	nonprofit or community group	
+159	non-government record	study	company	
+159	non-government record	dataset	company	
+159	observation	observation	news outlet	
+163	interview	interview	individual	
+163	interview	interview	individual	
+163	interview	interview	individual	
+163	interview	interview	nonprofit or community group	
+163	non-government record	social media post	individual	
+163	observation	observation	news outlet	
+163	own earlier coverage	own earlier coverage	news outlet	
+164	interview	interview	nonprofit or community group	
+185	government by request	press office	government: city	San Francisco Superior Court press office
+185	government record	agency website	government: city	San Francisco Superior Court website
+185	interview	interview	individual	
+185	interview	interview	expert	
+185	interview	interview	expert	
+185	news report	news report	news outlet	
+185	news report	news report	news outlet	
+185	non-government record	study	university or research body	
+185	non-government record	web page	university or research body	
+185	observation	observation	news outlet	
+185	own earlier coverage	own earlier coverage	news outlet	
+188	government by request	press office	government: city	San Francisco International Airport press office
+188	government by request	records request	government: city	San Francisco International Airport records requests
+188	government by request	press office	government: city	San Francisco Police Department press office
+188	government by request	records request	government: city	San Francisco Police Department records requests
+188	government record	meetings	government: city	San Francisco Airport Commission meetings
+188	government record	agency website	government: city	San Francisco International Airport website
+188	interview	interview	public employee	
+188	interview	interview	individual	
+188	interview	interview	nonprofit or community group	
+188	interview	interview	individual	
+188	interview	interview	public employee	
+188	interview	interview	public employee	
+188	observation	observation	news outlet	
+189	government by request	press office	government: federal	U.S. Coast Guard press office
+189	government record	agency website	government: federal	National Oceanic and Atmospheric Administration website
+189	interview	interview	expert	
+189	interview	interview	expert	
+189	interview	interview	company	
+189	interview	interview	expert	
+190	government by request	press office	government: city	Mayor's Office of Housing and Community Development press office
+190	government record	agency website	government: city	HOPE SF website
+190	government record	agency website	government: city	Mayor's Office of Housing and Community Development website
+190	government record	meetings	government: city	San Francisco Board of Supervisors meetings
+190	government record	agency website	government: city	San Francisco Board of Supervisors website
+190	government record	system	government: city	San Francisco Department of Building Inspection complaint tracking system
+190	government record	agency website	government: city	San Francisco Department of Building Inspection website
+190	government record	meetings	government: city	San Francisco Housing Authority Board of Commissioners meetings
+190	interview	interview	individual	
+190	interview	interview	company	
+190	interview	interview	individual	
+190	interview	interview	individual	
+190	interview	interview	individual	
+190	observation	observation	news outlet	
+190	own earlier coverage	own earlier coverage	news outlet	
+190	private material	private material	individual	
+190	private material	private material	individual	
+192	government record	agency website	government: state	California Department of Social Services website
+192	government record	system	government: city	San Francisco Ethics Commission campaign finance filings (NetFile)
+192	government record	agency website	government: city	SF.gov website
+192	government record	agency website	government: federal	U.S. Bureau of Labor Statistics website
+192	interview	interview	individual	
+192	interview	interview	individual	
+192	interview	interview	individual	
+192	interview	interview	individual	
+192	interview	interview	individual	
+192	interview	interview	individual	
+192	interview	interview	individual	
+192	interview	interview	individual	
+192	interview	interview	individual	
+192	interview	interview	individual	
+192	non-government record	web page	nonprofit or community group	
+192	non-government record	web page	individual	
+192	non-government record	web page	campaign or party	
+192	non-government record	web page	university or research body	
+192	non-government record	web page	nonprofit or community group	
+192	non-government record	web page	company	
+192	observation	observation	news outlet	
+192	own earlier coverage	own earlier coverage	news outlet	
+192	private material	private material	individual	
+192	private material	private material	individual	
+192	private material	private material	individual	
+192	private material	private material	individual	
+192	private material	private material	individual	
+194	foreign government record	report or document	government: other local	
+194	government record	court	government: other local	Riverside County Superior Court
+194	interview	interview	individual	
+194	interview	interview	nonprofit or community group	
+194	interview	interview	individual	
+194	interview	interview	individual	
+194	interview	interview	individual	
+194	interview	interview	individual	
+194	interview	interview	individual	
+194	interview	interview	individual	
+194	non-government record	web page	university or research body	
+194	non-government record	report or document	other	
+194	observation	observation	news outlet	
+194	own earlier coverage	own earlier coverage	news outlet	
+198	government by request	records request	government: city	San Francisco Board of Supervisors records requests
+198	government by request	records request	government: city	San Francisco Planning Department records requests
+198	government, unidentifiable	unidentifiable	government: city	unidentifiable: City of San Francisco (approving body not named)
+198	interview	interview	individual	
+198	interview	interview	expert	
+198	interview	interview	nonprofit or community group	
+198	interview	interview	individual	
+198	interview	interview	company	
+198	interview	interview	company	
+198	interview	interview	nonprofit or community group	
+198	interview	interview	company	
+198	interview	interview	individual	
+198	interview	interview	company	
+198	interview	interview	nonprofit or community group	
+198	interview	interview	company	
+198	non-government record	study	company	
+198	non-government record	web page	company	
+198	observation	observation	news outlet	
+198	own earlier coverage	own earlier coverage	news outlet	
+207	government by request	press office	government: city	San Francisco Office of the Assessor-Recorder press office
+207	government by request	records request	government: city	San Francisco Office of the Assessor-Recorder records requests
+207	government record	system	government: state	California Legislative Information
+207	government record	agency website	government: city	San Francisco Assessment Appeals Board website
+207	government record	agency website	government: city	San Francisco Office of the Assessor-Recorder website
+207	government record	agency website	government: city	San Francisco Office of the Controller website
+207	government record	agency website	government: city	San Francisco Office of the Treasurer and Tax Collector website
+207	government, unidentifiable	unidentifiable	government: city	unidentifiable: City and County of San Francisco
+207	interview	interview	individual	
+207	interview	interview	company	
+207	interview	interview	individual	
+207	news report	news report	news outlet	
+207	non-government record	web page	company	
+207	own earlier coverage	own earlier coverage	news outlet	
+208	interview	interview	religious body	
+208	non-government record	report or document	religious body	
+208	observation	observation	religious body	
+209	interview	interview	religious body	
+209	interview	interview	individual	
+209	interview	interview	individual	
+209	interview	interview	individual	
+209	interview	interview	individual	
+209	interview	interview	individual	
+209	interview	interview	individual	
+209	interview	interview	individual	
+209	interview	interview	individual	
+209	interview	interview	individual	
+209	non-government record	report or document	religious body	
+209	non-government record	web page	company	
+209	non-government record	web page	religious body	
+212	interview	interview	individual	
+212	interview	interview	religious body	
+212	news report	news report	news outlet	
+212	non-government record	report or document	religious body	
+219	government record	system	government: federal	Congress.gov
+219	government record	system	government: federal	Federal Register
+219	government record	agency website	government: federal	Library of Congress website
+219	government record	agency website	government: federal	National Archives and Records Administration website
+219	government record	agency website	government: federal	The White House website
+219	interview	interview	individual	
+219	interview	interview	nonprofit or community group	
+219	interview	interview	expert	
+219	interview	interview	individual	
+219	interview	interview	nonprofit or community group	
+219	interview	interview	nonprofit or community group	
+219	interview	interview	individual	
+219	interview	interview	nonprofit or community group	
+219	interview	interview	expert	
+219	non-government record	study	nonprofit or community group	
+219	non-government record	web page	nonprofit or community group	
+219	non-government record	web page	nonprofit or community group	
+219	observation	observation	news outlet	
+219	own earlier coverage	own earlier coverage	news outlet	
+221	government by request	press office	government: city	San Francisco Municipal Transportation Agency press office
+221	government record	meetings	government: city	San Francisco Board of Supervisors meetings
+221	government record	agency website	government: city	San Francisco County Transportation Authority website
+221	government record	agency website	government: city	San Francisco Department of Elections website
+221	government record	meetings	government: city	San Francisco Municipal Transportation Agency Board of Directors meetings
+221	government record	agency website	government: city	San Francisco Municipal Transportation Agency website
+221	interview	interview	nonprofit or community group	
+221	interview	interview	individual	
+221	interview	interview	individual	
+221	interview	interview	individual	
+221	interview	interview	individual	
+221	interview	interview	individual	
+221	interview	interview	campaign or party	
+221	non-government record	dataset	company	
+221	observation	observation	news outlet	
+221	own analysis	own analysis	news outlet	
+221	own earlier coverage	own earlier coverage	news outlet	
+222	interview	interview	individual	
+222	interview	interview	nonprofit or community group	
+222	interview	interview	company	
+222	interview	interview	individual	
+222	interview	interview	company	
+222	news report	news report	news outlet	
+222	observation	observation	news outlet	
+231	observation	observation	news outlet	
+231	own earlier coverage	own earlier coverage	news outlet	
+232	government by request	press office	government: city	San Francisco Office of the Controller press office
+232	government record	agency website	government: state	California Department of Finance website
+232	government record	agency website	government: federal	U.S. Census Bureau website
+232	interview	interview	expert	
+232	interview	interview	expert	
+232	interview	interview	expert	
+232	interview	interview	company	
+232	news report	news report	news outlet	
+232	non-government record	web page	other	
+232	non-government record	dataset	university or research body	
+232	non-government record	web page	other	
+232	non-government record	study	university or research body	
+232	observation	observation	news outlet	
+232	own analysis	own analysis	news outlet	
+232	own earlier coverage	own earlier coverage	news outlet	
+238	government by request	records request	government: federal	U.S. Department of Justice records requests
+238	government record	court	government: state	Supreme Court of California
+238	government record	court	government: federal	U.S. Court of Appeals for the Ninth Circuit
+238	government record	court	government: federal	U.S. District Court for the District of Nevada
+238	government record	court	government: federal	U.S. District Court for the Northern District of California
+238	government, unidentifiable	unidentifiable	government: federal	unidentifiable: Not stated (court not named)
+238	government, unidentifiable	unidentifiable	government: federal	unidentifiable: Not stated (courts not named)
+238	government, unidentifiable	unidentifiable	government: federal	unidentifiable: United States Congress and U.S. Department of Justice
+238	interview	interview	company	
+238	interview	interview	company	
+238	interview	interview	individual	
+238	news report	news report	news outlet	
+238	non-government record	web page	individual	
+238	observation	observation	news outlet	
+239	own analysis	own analysis	news outlet	
+239	own earlier coverage	own earlier coverage	news outlet	
+245	government record	agency website	government: federal	The White House website
+245	interview	interview	individual	
+245	interview	interview	nonprofit or community group	
+245	interview	interview	nonprofit or community group	
+245	interview	interview	nonprofit or community group	
+245	interview	interview	nonprofit or community group	
+245	interview	interview	individual	
+245	interview	interview	company	
+245	news report	news report	news outlet	
+245	news report	news report	news outlet	
+245	news report	news report	news outlet	
+245	non-government record	report or document	nonprofit or community group	
+245	non-government record	web page	company	
+245	non-government record	web page	company	
+245	non-government record	study	university or research body	
+245	own earlier coverage	own earlier coverage	news outlet	
+245	private material	private material	individual	
+258	government by request	press office	government: state	California Department of Justice press office
+258	government by request	press office	government: federal	U.S. Department of Justice press office
+258	government by request	records request	government: federal	U.S. Department of Justice records requests
+258	government record	agency website	government: city	Office of the Mayor of San Francisco website
+258	government record	agency website	government: federal	The White House website
+258	government record	agency website	government: federal	U.S. Census Bureau website
+258	government record	agency website	government: federal	U.S. Department of Justice, Office of Justice Programs website
+258	government record	meetings	government: federal	U.S. Senate Committee on the Judiciary meetings
+258	government, unidentifiable	unidentifiable	government: federal	unidentifiable: Federal court (court not named)
+258	interview	interview	nonprofit or community group	
+258	interview	interview	expert	
+258	interview	interview	nonprofit or community group	
+258	interview	interview	individual	
+258	news report	news report	news outlet	
+258	news report	news report	news outlet	
+258	non-government record	study	nonprofit or community group	
+258	observation	observation	news outlet	
+258	own earlier coverage	own earlier coverage	news outlet	
+260	government by request	records request	government: city	San Francisco Public Library records requests
+260	interview	interview	company	
+260	interview	interview	individual	
+260	interview	interview	individual	
+260	news report	news report	news outlet	
+260	non-government record	report or document	other	
+260	observation	observation	news outlet	
+260	own earlier coverage	own earlier coverage	news outlet	
+260	private material	private material	individual	
+264	interview	interview	company	
+264	interview	interview	company	
+264	interview	interview	company	
+264	interview	interview	company	
+264	interview	interview	company	
+264	news report	news report	news outlet	
+264	news report	news report	news outlet	
+264	non-government record	dataset	company	
+264	own earlier coverage	own earlier coverage	news outlet	
+272	government by request	press office	government: city	San Francisco District Attorney's Office press office
+272	government by request	press office	government: city	San Francisco Public Defender's Office press office
+272	government by request	press office	government: city	San Francisco Superior Court press office
+272	government record	court	government: state	California Court of Appeal, First Appellate District
+272	government record	court	government: city	San Francisco Superior Court
+276	interview	interview	individual	
+276	observation	observation	news outlet	
+276	own earlier coverage	own earlier coverage	news outlet	
+277	government by request	records request	government: city	San Francisco Department of Building Inspection records requests
+277	government record	system	government: federal	IRS Tax Exempt Organization Search
+277	government record	meetings	government: city	San Francisco Board of Supervisors meetings
+277	interview	interview	company	
+277	interview	interview	nonprofit or community group	
+277	interview	interview	individual	
+277	interview	interview	individual	
+277	interview	interview	union or professional association	
+277	interview	interview	expert	
+277	interview	interview	individual	
+277	news report	news report	news outlet	
+277	non-government record	report or document	nonprofit or community group	
+277	non-government record	report or document	individual	
+277	own earlier coverage	own earlier coverage	news outlet	
+277	private material	private material	other	
+284	government by request	press office	government: city	San Francisco Department of Public Health press office
+284	government by request	press office	government: city	San Francisco Police Department press office
+284	government by request	press office	government: city	San Francisco Recreation and Park Department press office
+284	government record	system	government: city	San Francisco Board of Supervisors legislation (Legistar)
+284	interview	interview	individual	
+284	interview	statement	government: city	
+284	interview	interview	individual	
+284	observation	observation	news outlet	
+286	interview	interview	individual	
+286	news report	news report	news outlet	
+286	news report	news report	news outlet	
+286	news report	news report	news outlet	
+286	news report	news report	news outlet	
+286	news report	news report	news outlet	
+286	non-government record	web page	individual	
+286	non-government record	web page	company	
+286	non-government record	web page	nonprofit or community group	
+286	observation	observation	news outlet	
+286	own earlier coverage	own earlier coverage	news outlet	
+288	interview	interview	union or professional association	
+288	interview	interview	nonprofit or community group	
+288	non-government record	report or document	union or professional association	
+288	non-government record	web page	nonprofit or community group	
+288	own analysis	own analysis	news outlet	
+288	own earlier coverage	own earlier coverage	news outlet	
+291	government by request	press office	government: city	San Francisco Unified School District press office
+291	government by request	records request	government: city	San Francisco Unified School District records requests
+291	government record	agency website	government: city	San Francisco Unified School District website
+291	own earlier coverage	own earlier coverage	news outlet	
+293	government by request	records request	government: state	California Office of the Attorney General records requests
+293	government by request	press office	government: city	San Francisco Animal Care and Control press office
+293	government record	agency website	government: state	California Department of Fish and Wildlife website
+293	government record	system	government: city	San Francisco Board of Supervisors legislation (Legistar)
+293	interview	interview	expert	
+293	interview	interview	company	
+293	interview	interview	expert	
+293	interview	interview	individual	
+293	interview	interview	nonprofit or community group	
+293	interview	interview	individual	
+293	interview	interview	individual	
+293	non-government record	web page	individual	
+293	non-government record	report or document	nonprofit or community group	
+293	non-government record	report or document	other	
+293	non-government record	study	university or research body	
+293	observation	observation	news outlet	
+293	own earlier coverage	own earlier coverage	news outlet	
+293	private material	private material	company	
+293	private material	private material	nonprofit or community group	
+308	interview	interview	individual	
+308	interview	interview	nonprofit or community group	
+308	interview	interview	individual	
+308	interview	interview	individual	
+308	interview	interview	individual	
+308	interview	interview	individual	
+308	interview	interview	individual	
+308	interview	interview	individual	
+308	interview	interview	individual	
+308	non-government record	web page	nonprofit or community group	
+308	non-government record	web page	nonprofit or community group	
+308	observation	observation	news outlet	
+315	government by request	press office	government: other local	San Mateo County District Attorney's Office press office
+315	government record	court	government: other local	San Mateo County Superior Court
+315	interview	interview	public employee	
+315	interview	interview	individual	
+315	interview	interview	government (not in list)	
+315	interview	interview	individual	
+315	news report	news report	news outlet	
+315	non-government record	web page	nonprofit or community group	
+315	non-government record	social media post	other	
+315	observation	observation	news outlet	
+315	own earlier coverage	own earlier coverage	news outlet	
+320	government by request	press office	government: city	San Francisco Public Utilities Commission press office
+320	government record	agency website	government: other local	Bay Area Water Supply and Conservation Agency website
+320	government record	agency website	government: state	California Department of Fish and Wildlife website
+320	government record	agency website	government: state	California Department of Forestry and Fire Protection website
+320	government record	agency website	government: federal	National Park Service website
+320	government record	agency website	government: city	San Francisco Public Utilities Commission website
+320	government record	agency website	government: city	San Francisco Recreation and Park Department website
+320	interview	interview	individual	
+320	interview	interview	individual	
+320	news report	news report	news outlet	
+320	news report	news report	news outlet	
+320	news report	news report	news outlet	
+320	non-government record	web page	company	
+320	observation	observation	news outlet	
+320	own earlier coverage	own earlier coverage	news outlet	
+321	government by request	press office	government: city	Office of Supervisor Connie Chan press office
+321	government by request	records request	government: city	San Francisco Budget and Legislative Analyst's Office records requests
+321	government record	system	government: federal	IRS Tax Exempt Organization Search
+321	government record	meetings	government: city	San Francisco Board of Supervisors meetings
+321	government, unidentifiable	unidentifiable	government: city	unidentifiable: City and County of San Francisco
+321	interview	interview	nonprofit or community group	
+321	non-government record	report or document	nonprofit or community group	
+321	own earlier coverage	own earlier coverage	news outlet	
+323	observation	observation	news outlet	
+324	government by request	records request	government: federal	National Archives and Records Administration records requests
+324	government by request	records request	government: city	San Francisco Board of Supervisors records requests
+324	government record	agency website	government: state	California State Library website
+324	government record	system	government: federal	Congress.gov
+324	government record	system	government: federal	Federal Register
+324	government record	agency website	government: city	San Francisco Unified School District website
+324	government record	court	government: federal	Supreme Court of the United States
+324	government record	agency website	government: federal	U.S. Department of Homeland Security website
+324	interview	interview	nonprofit or community group	
+324	interview	interview	expert	
+324	interview	interview	nonprofit or community group	
+324	interview	interview	nonprofit or community group	
+324	non-government record	report or document	university or research body	
+324	non-government record	social media post	other	
+324	observation	observation	news outlet	
+324	own earlier coverage	own earlier coverage	news outlet	
+328	interview	interview	individual	
+331	government record	system	government: city	DataSF open data portal
+331	interview	interview	individual	
+331	news report	news report	news outlet	
+331	non-government record	web page	other	
+340	government by request	records request	government: federal	U.S. Immigration and Customs Enforcement records requests
+340	government record	system	government: federal	ICE Online Detainee Locator System
+340	government record	agency website	government: federal	U.S. Immigration and Customs Enforcement website
+340	government record	court	government: federal	U.S. immigration courts (Executive Office for Immigration Review)
+340	interview	interview	nonprofit or community group	
+340	interview	interview	individual	
+340	interview	interview	nonprofit or community group	
+340	news report	news report	news outlet	
+340	news report	news report	news outlet	
+340	news report	news report	news outlet	
+340	observation	observation	news outlet	
+340	own earlier coverage	own earlier coverage	news outlet	
+340	private material	private material	individual	
+345	government by request	records request	government: state	Washington State Department of Health records requests
+345	government record	agency website	government: federal	U.S. Food and Drug Administration website
+345	government, unidentifiable	unidentifiable	government: state	unidentifiable: Not stated (business registry not named)
+345	government, unidentifiable	unidentifiable	government: state	unidentifiable: State of Washington (agency not named)
+345	interview	interview	individual	
+345	news report	news report	news outlet	
+345	non-government record	web page	company	
+345	non-government record	social media post	company	
+345	non-government record	social media post	individual	
+345	observation	observation	news outlet	
+352	interview	interview	individual	
+352	interview	interview	individual	
+352	interview	interview	individual	
+352	interview	interview	individual	
+352	news report	news report	news outlet	
+352	news report	news report	news outlet	
+352	news report	news report	news outlet	
+352	news report	news report	news outlet	
+352	news report	news report	news outlet	
+352	non-government record	web page	company	
+352	non-government record	web page	other	
+352	non-government record	web page	company	
+352	non-government record	web page	other	
+352	observation	observation	news outlet	
+353	government by request	records request	government: state	California Department of Public Health records requests
+353	government by request	press office	government: state	Office of the Governor of California press office
+353	government by request	records request	government: city	San Francisco Office of the Chief Medical Examiner records requests
+353	government by request	press office	government: city	San Francisco Police Department press office
+353	government record	system	government: state	California Legislative Information
+353	government, unidentifiable	unidentifiable	government: other local	unidentifiable: County government
+353	government, unidentifiable	unidentifiable	government: other local	unidentifiable: Local police departments (not named)
+353	government, unidentifiable	unidentifiable	government: state	unidentifiable: State of California
+353	government, unidentifiable	unidentifiable	government: state	unidentifiable: State of California (agency not named)
+353	interview	interview	company	
+353	interview	interview	individual	
+353	interview	interview	expert	
+353	interview	interview	expert	
+353	interview	interview	individual	
+353	interview	interview	company	
+353	interview	interview	company	
+353	interview	interview	expert	
+353	interview	interview	individual	
+353	interview	interview	expert	
+353	observation	observation	news outlet	
+353	own analysis	own analysis	news outlet	
+353	own earlier coverage	own earlier coverage	news outlet	
+353	private material	private material	individual	
+353	private material	private material	individual	
+357	interview	interview	company	
+357	interview	interview	company	
+357	interview	interview	company	
+357	interview	interview	company	
+357	interview	interview	union or professional association	
+357	interview	interview	company	
+357	own earlier coverage	own earlier coverage	news outlet	
+357	private material	private material	company	
+359	foreign government record	web page	government: federal	
+359	foreign government record	web page	government: state	
+359	government record	system	government: federal	FDA Import Alerts
+359	government record	agency website	government: other local	Los Angeles County Department of Health Services website
+359	government record	agency website	government: federal	U.S. Customs and Border Protection website
+359	government record	agency website	government: federal	U.S. Food and Drug Administration website
+359	interview	interview	individual	
+359	interview	interview	public employee	
+359	interview	interview	individual	
+359	interview	interview	company	
+359	interview	interview	nonprofit or community group	
+359	interview	interview	expert	
+359	interview	interview	company	
+359	non-government record	study	university or research body	
+359	non-government record	study	university or research body	
+359	non-government record	study	university or research body	
+359	non-government record	study	university or research body	
+359	non-government record	web page	nonprofit or community group	
+359	non-government record	study	university or research body	
+359	observation	observation	news outlet	
+364	interview	interview	individual	
+364	news report	news report	news outlet	
+364	news report	news report	news outlet	
+364	non-government record	web page	nonprofit or community group	
+364	non-government record	social media post	individual	
+364	non-government record	web page	university or research body	
+364	non-government record	report or document	company	
+364	non-government record	web page	other	
+364	non-government record	web page	company	
+364	observation	observation	news outlet	
+364	own earlier coverage	own earlier coverage	news outlet	
+365	interview	interview	individual	
+365	interview	interview	individual	
+365	interview	interview	individual	
+365	interview	interview	individual	
+365	interview	interview	individual	
+365	observation	observation	news outlet	
+370	government by request	press office	government: state	San Francisco Bay Regional Water Quality Control Board press office
+370	government record	agency website	government: other local	Association of Bay Area Governments website
+370	government record	agency website	government: other local	East Bay Regional Park District website
+370	government record	agency website	government: other local	San Francisco Bay Restoration Authority website
+370	interview	interview	university or research body	
+370	observation	observation	news outlet	
+370	own earlier coverage	own earlier coverage	news outlet	
+383	government by request	press office	government: other local	City of Oakland Department of Public Works press office
+383	government by request	records request	government: federal	National Archives and Records Administration records requests
+383	government by request	press office	government: city	San Francisco Department of Public Health press office
+383	government by request	press office	government: city	San Francisco Office of Resilience and Capital Planning press office
+383	government by request	press office	government: other local	San Jose Department of Transportation press office
+383	government record	agency website	government: state	California Occupational Safety and Health Standards Board website
+383	government record	agency website	government: other local	City of Oakland website
+383	government record	agency website	government: other local	City of San Jose website
+383	government record	agency website	government: state	Heat Ready CA website
+383	government record	agency website	government: federal	National Oceanic and Atmospheric Administration website
+383	government record	agency website	government: city	San Francisco Municipal Transportation Agency website
+383	government record	agency website	government: city	San Francisco Office of Resilience and Capital Planning website
+383	government record	agency website	government: city	San Francisco Planning Department website
+383	government record	agency website	government: city	San Francisco Recreation and Park Department website
+383	government record	agency website	government: federal	U.S. Census Bureau website
+383	government record	agency website	government: federal	U.S. Environmental Protection Agency website
+383	government record	agency website	government: federal	U.S. Forest Service website
+383	government, unidentifiable	unidentifiable	government: city	unidentifiable: City and County of San Francisco
+383	interview	interview	nonprofit or community group	
+383	interview	interview	expert	
+383	news report	news report	news outlet	
+383	news report	news report	news outlet	
+383	non-government record	web page	nonprofit or community group	
+383	non-government record	web page	university or research body	
+383	non-government record	report or document	nonprofit or community group	
+383	non-government record	study	university or research body	
+383	non-government record	dataset	university or research body	
+383	non-government record	web page	other	
+383	own analysis	own analysis	news outlet	
+383	own earlier coverage	own earlier coverage	news outlet	
+387	government by request	press office	government: city	San Francisco Department of Public Health press office
+387	government record	agency website	government: city	San Francisco Department of Elections website
+387	government record	agency website	government: city	SF.gov website
+387	government, unidentifiable	unidentifiable	government: city	unidentifiable: San Francisco Department of Public Health
+387	interview	interview	individual	
+387	interview	interview	nonprofit or community group	
+387	interview	interview	expert	
+387	interview	interview	individual	
+387	interview	interview	public employee	
+387	interview	interview	nonprofit or community group	
+387	interview	interview	individual	
+387	observation	observation	news outlet	
+387	own earlier coverage	own earlier coverage	news outlet	
+407	government by request	records request	government: federal	Internal Revenue Service records requests
+407	government by request	press office	government: city	Office of the Mayor of San Francisco press office
+407	interview	interview	government (not in list)	
+407	interview	interview	individual	
+407	interview	interview	expert	
+407	interview	interview	other	
+407	observation	observation	news outlet	
+407	own earlier coverage	own earlier coverage	news outlet	
+407	private material	private material	individual	
+407	private material	private material	other	
+408	government by request	records request	government: other local	Lorain County Children Services records requests
+408	government record	agency website	government: other local	San Francisco Bay Area Rapid Transit District website
+408	interview	interview	individual	
+408	interview	interview	individual	
+408	interview	interview	individual	
+408	interview	interview	individual	
+408	non-government record	social media post	individual	
+408	observation	observation	news outlet	
+408	own earlier coverage	own earlier coverage	news outlet	
+408	private material	private material	individual	
+410	government record	meetings	government: city	San Francisco Board of Education meetings
+410	government record	agency website	government: city	San Francisco Unified School District website
+410	government record	agency website	government: other local	San Leandro Unified School District website
+410	non-government record	study	university or research body	
+410	non-government record	report or document	company	
+418	government by request	records request	government: city	San Francisco Office of Cannabis records requests
+418	government record	system	government: city	American Legal Publishing San Francisco municipal codes
+418	government record	agency website	government: state	California Department of Cannabis Control website
+418	government record	system	government: state	California Department of Tax and Fee Administration data portal
+418	government record	system	government: state	California Legislative Information
+418	government record	system	government: state	California Secretary of State Business Search
+418	government record	meetings	government: other local	City of Bloomington City Council meetings
+418	government record	agency website	government: state	Illinois Department of Commerce and Economic Opportunity website
+418	government record	agency website	government: state	Office of the Governor of California website
+418	government record	agency website	government: city	Office of the Mayor of San Francisco website
+418	government record	system	government: city	San Francisco Board of Supervisors legislation (Legistar)
+418	government record	meetings	government: city	San Francisco Board of Supervisors meetings
+418	government record	meetings	government: city	San Francisco Planning Commission meetings
+418	government record	court	government: city	San Francisco Superior Court
+418	government record	agency website	government: federal	U.S. Attorney's Office, Central District of California website
+418	government, unidentifiable	unidentifiable	government: city	unidentifiable: Court not named in story
+418	government, unidentifiable	unidentifiable	government: state	unidentifiable: State of Illinois
+418	interview	interview	individual	
+418	interview	interview	expert	
+418	interview	interview	individual	
+418	interview	interview	company	
+418	interview	interview	company	
+418	interview	interview	individual	
+418	interview	interview	individual	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	news report	news report	news outlet	
+418	non-government record	report or document	company	
+418	non-government record	report or document	company	
+418	non-government record	social media post	individual	
+418	non-government record	report or document	company	
+418	non-government record	web page	company	
+418	observation	observation	news outlet	
+418	own earlier coverage	own earlier coverage	news outlet	
+418	private material	private material	other	
+418	private material	private material	company	
+418	private material	private material	company	
+420	government record	agency website	government: other local	Oakland Public Library website
+420	interview	interview	individual	
+420	interview	interview	individual	
+420	interview	interview	company	
+420	interview	interview	individual	
+420	interview	interview	individual	
+420	interview	interview	individual	
+420	interview	interview	individual	
+420	news report	news report	news outlet	
+420	news report	news report	news outlet	
+420	non-government record	web page	company	
+420	non-government record	web page	company	
+420	non-government record	social media post	company	
+420	non-government record	web page	company	
+420	non-government record	web page	nonprofit or community group	
+420	observation	observation	news outlet	
