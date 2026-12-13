@@ -186,7 +186,7 @@ One row is one entry point. 200 rows. Key: `entry_point`.
 
 ### tools/tools.tsv
 
-One row is one tool. 118 rows. Key: `tool`. The descriptive columns hold what the tool states on its own pages. `kind`, `price_category` and `status` are labels this project assigned from those pages. The pages were read between 2026-12-01 and 2026-12-13. “Not stated” means the pages read did not say.
+One row is one tool. 118 rows. Key: `tool`. The descriptive columns hold what the tool states on its own pages. `kind`, `price_category` and `status` are labels this project assigned from those pages. The pages were read between 2026-12-01 and 2026-12-13, and every price was checked again on 2026-12-13. “Not stated” means the pages read did not say.
 
 - `tool`: the tool’s name.
 - `kind`: `service`, `ai connector` or `open-source code`.
@@ -194,8 +194,13 @@ One row is one tool. 118 rows. Key: `tool`. The descriptive columns hold what th
 - `places`: the places the tool says it covers.
 - `period`: the time span the tool says it covers.
 - `gives`: `content` (the records themselves), `pointer` (links or alerts that point to records), `both` or `not stated`.
-- `price`: the price in the tool’s own terms.
-- `price_category`: `free`, `free tier plus paid`, `paid` or `price not public`.
+- `price`: the price in the tool’s own terms: what a free tier offers and the lowest paid price, in the currency and period the tool gives, not converted.
+- `price_category`: one of four labels.
+  - `free`: a reporter pays nothing to get the records. A free key, a free account, or an open site with no account, paywall or paid plan counts as free.
+  - `free tier plus paid`: a lasting free plan, or free use for some users such as journalists or non-commercial users, and paid plans.
+  - `paid`: no lasting free plan. A free trial, one-time sign-up credits and public-benefit access on request do not count as a free tier. A tool that gives only a quote reads “paid (no public price; ...)”.
+  - `price not public`: the tool’s own pages do not say whether it charges.
+  - A connector or program that needs another service’s paid key to work is labeled by that key. An optional paid step does not change the label.
 - `ai_interface`: the interface for AI assistants or programs: `mcp`, `api`, `both`, `none` or `not stated`.
 - `status`: `operating`, or `not reachable` when the tool’s pages did not load on the days they were read (no tool in this version).
 - `built_on`: the system or interface the tool says it draws its records from, when it names one.
