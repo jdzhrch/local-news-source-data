@@ -28,13 +28,13 @@ The tool data lists tools that offer government records in another way: services
 | | `inventory/government-sources.tsv` | one government document or statement in a story, with the question it answers | 478 | stories; entry points |
 | | `inventory/entry-points.tsv` | one entry point, with its kind, level, layer and how to get it | 200 | |
 | Tool data | `tools/tools.tsv` | one tool, with the records, places, price, form and link it states | 118 | |
-| | `tools/claims.tsv` | one tool that says it provides one entry point, with the page that says so and what the tool says it leaves out | 167 | tools; entry points |
+| | `tools/claims.tsv` | one tool that says it provides one entry point, with the page that says so and what the tool says it leaves out | 169 | tools; entry points |
 
 Two documents give the rules. [`docs/award-inclusion-rule.md`](docs/award-inclusion-rule.md) states which contests are in the award table and lists the 20 contests that were taken out, with the reason. [`docs/sources-and-entry-points.md`](docs/sources-and-entry-points.md) defines government sources, entry points, source uses, the five layers and the line between a source and a tool.
 
 All tables are tab-separated UTF-8 text with one header row. A field that contains a tab, a quote mark or a line break is wrapped in double quotes, so read the files with a CSV library and set the delimiter to a tab. An empty field means the value is missing or does not apply.
 
-An example shows how the tables connect. KQED Public Radio’s story “Fake Red Curbs Cause Confusion in San Francisco” is story 1 in `inventory/stories.tsv`. In `awards/entries.tsv`, entry 4141 carries `story_id` 1: second place for Feature Story/Light Subject, Radio/Podcast division, in the 2025 Greater Bay Area Journalism Awards (contest R030, San Francisco Press Club). In `inventory/uses.tsv`, story 1 has nine uses. One of them has the class `government record` and the entry point California Legislative Information. In `inventory/government-sources.tsv`, source s003 is the document behind that use: the California daylighting law. Its holder is the California Legislature. It answers the question “Whether California law bans parking within 20 feet of a crosswalk and when it took effect”. In `inventory/entry-points.tsv`, California Legislative Information is a state system in layer 1. Its row says the site has an official bulk download with current records, and that a free outside service, the Open States API, says it offers these records. In `tools/claims.tsv`, one tool names this entry point (OpenCivicQuery), six tools say they cover every state legislature, and for one tool the pages do not settle it. OpenCivicQuery’s row says the tool leaves out bill text and the text of California’s codes. Each tool’s price and form are in `tools/tools.tsv`.
+An example shows how the tables connect. KQED Public Radio’s story “Fake Red Curbs Cause Confusion in San Francisco” is story 1 in `inventory/stories.tsv`. In `awards/entries.tsv`, entry 4141 carries `story_id` 1: second place for Feature Story/Light Subject, Radio/Podcast division, in the 2025 Greater Bay Area Journalism Awards (contest R030, San Francisco Press Club). In `inventory/uses.tsv`, story 1 has nine uses. One of them has the class `government record` and the entry point California Legislative Information. In `inventory/government-sources.tsv`, source s003 is the document behind that use: the California daylighting law. Its holder is the California Legislature. It answers the question “Whether California law bans parking within 20 feet of a crosswalk and when it took effect”. In `inventory/entry-points.tsv`, California Legislative Information is a state system in layer 1. Its row says the site has an official bulk download with current records, and that a free outside service, the Open States API, says it offers these records. In `tools/claims.tsv`, one tool names this entry point (OpenCivicQuery), seven tools say they cover every state legislature, and for one tool the pages do not settle it. OpenCivicQuery’s row says the tool leaves out bill text and the text of California’s codes. Each tool’s price and form are in `tools/tools.tsv`.
 
 ## Definitions
 
@@ -203,7 +203,7 @@ One row is one tool. 118 rows. Key: `tool`. The descriptive columns hold what th
 
 ### tools/claims.tsv
 
-One row is one tool that says it provides one entry point. 167 rows: 104 `named`, 32 `class` and 31 `unclear`. Key: `tool` and `entry_point` together.
+One row is one tool that says it provides one entry point. 169 rows: 104 `named`, 34 `class` and 31 `unclear`. Key: `tool` and `entry_point` together.
 
 - `tool`: the tool (links to `tools/tools.tsv`).
 - `entry_point`: the entry point (links to `inventory/entry-points.tsv`).

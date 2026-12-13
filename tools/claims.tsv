@@ -85,6 +85,8 @@ juriscraper	U.S. Court of Appeals for the Ninth Circuit	class	content	opinions f
 juriscraper	U.S. District Court for the District of Nevada	named	content	The PACER court list in the code (juriscraper/pacer/courts.json) includes Nevada under U.S. District Courts; https://github.com/freelawproject/juriscraper			
 juriscraper	U.S. District Court for the Northern District of California	named	content	The PACER court list in the code (juriscraper/pacer/courts.json) includes California Northern under U.S. District Courts; https://github.com/freelawproject/juriscraper			
 legal-court-mcp-server (PyPI)	Supreme Court of the United States	named	content	"example search with court=""scotus"" over 3M+ US decisions: https://pypi.org/project/legal-court-mcp-server/"			
+LegiScan API	California Legislative Information	class	content	The API serves legislation in all 50 states and Congress: bill details, status, sponsors, full bill texts and roll call records (https://legiscan.com/legiscan).			
+LegiScan API	Congress.gov	class	content	The API serves legislation in all 50 states and Congress: bill details, status, sponsors, full bill texts and roll call records (https://legiscan.com/legiscan).			
 legiscan-mcp (sh-patterson)	California Legislative Information	class	content	bills, votes and legislators for all 50 states; https://glama.ai/mcp/servers/@sh-patterson/legiscan-mcp			
 legiscan-mcp (sh-patterson)	Congress.gov	class	content	bills and votes for Congress; https://glama.ai/mcp/servers/@sh-patterson/legiscan-mcp			
 MyTown MCP (mytown-mcp)	City of Bloomington City Council meetings	named	pointer	https://search.theboringparts.com/v2/cities?q=Bloomington lists Bloomington, Illinois, as a city with 1,489 meetings.			
