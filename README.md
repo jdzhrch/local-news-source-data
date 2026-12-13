@@ -197,7 +197,7 @@ One row is one tool. 118 rows. Key: `tool`. The descriptive columns hold what th
 - `price`: the price in the tool’s own terms.
 - `price_category`: `free`, `free tier plus paid`, `paid` or `price not public`.
 - `ai_interface`: the interface for AI assistants or programs: `mcp`, `api`, `both`, `none` or `not stated`.
-- `status`: `operating`, or `not reachable` when the tool’s pages did not load on the days they were read (one tool).
+- `status`: `operating`, or `not reachable` when the tool’s pages did not load on the days they were read (no tool in this version).
 - `built_on`: the system or interface the tool says it draws its records from, when it names one.
 - `url`: the tool’s address.
 
