@@ -46,7 +46,7 @@ Some contests are run by organizations outside journalism, such as bar associati
 ## How completeness was checked
 
 - Core organizers were matched against the rosters of NATAS chapters, RTDNA Murrow regions, SPJ professional chapters, state press associations and state broadcasters associations. A roster match confirms the organization only.
-- Five states were drawn at random from the states that played no part in building the table: Iowa, Idaho, Illinois, Kentucky and Louisiana. In each state, the contests that 10 to 12 newsrooms reported winning were matched against the table. Of 85 contests that met the rule, 79 were in the table (93 percent). The six missing contests were then added. This check cannot find a contest that none of the sampled newsrooms won.
+- Five states were drawn at random from the states that played no part in building the table: Iowa, Idaho, Illinois, Kentucky and Louisiana. In each state, the contests that 10 to 12 newsrooms reported winning were matched against the table.
 
 ## Excluded contests
 
@@ -75,4 +75,4 @@ Twenty contests were found and then taken out of the table. They are listed here
 | R426 | Open Government Award for Media | Virginia Coalition for Open Government | It honors a career, service or contribution and judges no specific work. |
 | R437 | Openness in Government Awards (Opees) | Wisconsin Freedom of Information Council | It honors a career, service or contribution and judges no specific work. |
 
-An organizer who thinks a contest was excluded by mistake can open an issue in this repository.
+An organizer who wants to add or update a contest can open an issue in this repository.
