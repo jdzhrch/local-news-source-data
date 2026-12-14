@@ -101,8 +101,8 @@ story_id	class	kind	sector	entry_point
 72	government by request	press office	government: other local	Office of the Mayor of Oakland press office
 72	government by request	press office	government: city	Office of the Mayor of San Francisco press office
 72	government by request	press office	government: federal	U.S. Department of Homeland Security press office
-72	government record	system	government: federal	Donald J. Trump on Truth Social
-72	government record	system	government: other local	Mayor of San Jose on X
+72	government record	agency website	government: federal	Donald J. Trump on Truth Social
+72	government record	agency website	government: other local	Mayor of San Jose on X
 72	interview	interview	individual	
 72	interview	interview	individual	
 72	interview	interview	individual	
@@ -173,7 +173,7 @@ story_id	class	kind	sector	entry_point
 78	private material	private material	individual	
 88	government by request	press office	government: federal	Executive Office for Immigration Review press office
 88	government record	system	government: federal	Congress.gov
-88	government record	system	government: federal	Donald J. Trump on Truth Social
+88	government record	agency website	government: federal	Donald J. Trump on Truth Social
 88	government record	agency website	government: federal	Executive Office for Immigration Review website
 88	government record	court	government: federal	Supreme Court of the United States
 88	government record	agency website	government: federal	U.S. Citizenship and Immigration Services website
@@ -301,7 +301,7 @@ story_id	class	kind	sector	entry_point
 126	government record	agency website	government: state	California Department of Health Care Services website
 126	government record	system	government: federal	Congress.gov
 126	government record	agency website	government: federal	Congressional Budget Office website
-126	government record	system	government: federal	Donald J. Trump on Truth Social
+126	government record	agency website	government: federal	Donald J. Trump on Truth Social
 126	government record	system	government: federal	Federal Register
 126	interview	statement	government: state	
 126	interview	interview	expert	

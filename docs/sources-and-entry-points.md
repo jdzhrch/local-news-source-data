@@ -24,7 +24,7 @@ An entry point is one place where a kind of government information can be obtain
 | Kind | One entry point is | Example |
 |---|---|---|
 | system | one database or search system with its own way to query or download | an open data portal, a legislation system, a court docket system |
-| agency website | one agency’s website and publications | the transportation agency’s pages and reports |
+| agency website | one agency’s or official’s website and publications (an official’s account on a social media platform counts here) | the transportation agency’s pages and reports |
 | records request | one agency’s channel for public records requests (retrieval from an archive counts here) | a request to the health department |
 | press office | one agency’s replies to reporters | a statement from the police department’s spokesperson |
 | meetings | one body’s meetings: agendas, minutes, video and votes | the Board of Supervisors’ meetings |
