@@ -76,7 +76,7 @@ story_id	class	kind	sector	entry_point
 48	non-government record	social media post	individual	
 48	non-government record	social media post	nonprofit or community group	
 48	own earlier coverage	own earlier coverage	news outlet	
-70	government by request	press office	government: city	San Francisco Veterans Affairs Commission press office
+70	government by request	press office	government: city	San Francisco Veterans Affairs Council press office
 70	government by request	press office	government: federal	U.S. Department of Veterans Affairs press office
 70	government record	court	government: federal	Supreme Court of the United States
 70	government record	agency website	government: federal	U.S. Department of Veterans Affairs website
@@ -244,7 +244,7 @@ story_id	class	kind	sector	entry_point
 112	foreign government record	web page	government: federal	
 112	foreign government record	web page	government: federal	
 112	government by request	records request	government: federal	U.S. Immigration and Customs Enforcement records requests
-112	government record	court	government: federal	San Francisco Immigration Court
+112	government by request	records request	government: federal	Executive Office for Immigration Review records requests
 112	government record	agency website	government: federal	U.S. Citizenship and Immigration Services website
 112	government, unidentifiable	unidentifiable	government: federal	unidentifiable: U.S. federal court
 112	interview	interview	nonprofit or community group	
@@ -816,7 +816,6 @@ story_id	class	kind	sector	entry_point
 324	non-government record	social media post	other	
 324	observation	observation	news outlet	
 324	own earlier coverage	own earlier coverage	news outlet	
-328	interview	interview	individual	
 331	government record	system	government: city	DataSF open data portal
 331	interview	interview	individual	
 331	news report	news report	news outlet	
@@ -824,7 +823,7 @@ story_id	class	kind	sector	entry_point
 340	government by request	records request	government: federal	U.S. Immigration and Customs Enforcement records requests
 340	government record	system	government: federal	ICE Online Detainee Locator System
 340	government record	agency website	government: federal	U.S. Immigration and Customs Enforcement website
-340	government record	court	government: federal	U.S. immigration courts (Executive Office for Immigration Review)
+340	government by request	records request	government: federal	Executive Office for Immigration Review records requests
 340	interview	interview	nonprofit or community group	
 340	interview	interview	individual	
 340	interview	interview	nonprofit or community group	
@@ -927,13 +926,6 @@ story_id	class	kind	sector	entry_point
 365	interview	interview	individual	
 365	interview	interview	individual	
 365	observation	observation	news outlet	
-370	government by request	press office	government: state	San Francisco Bay Regional Water Quality Control Board press office
-370	government record	agency website	government: other local	Association of Bay Area Governments website
-370	government record	agency website	government: other local	East Bay Regional Park District website
-370	government record	agency website	government: other local	San Francisco Bay Restoration Authority website
-370	interview	interview	university or research body	
-370	observation	observation	news outlet	
-370	own earlier coverage	own earlier coverage	news outlet	
 383	government by request	press office	government: other local	City of Oakland Department of Public Works press office
 383	government by request	records request	government: federal	National Archives and Records Administration records requests
 383	government by request	press office	government: city	San Francisco Department of Public Health press office
