@@ -45,7 +45,7 @@ Some contests are run by organizations outside journalism, such as bar associati
 
 ## How completeness was checked
 
-- Core organizers were matched against the rosters of NATAS chapters, RTDNA Murrow regions, SPJ professional chapters, state press associations and state broadcasters associations. A roster match confirms the organization only.
+- Core organizers were matched against the rosters of NATAS chapters, RTDNA Murrow regions, SPJ professional chapters, state press associations and state broadcasters associations.
 - Five states were drawn at random from the states that played no part in building the table: Iowa, Idaho, Illinois, Kentucky and Louisiana. In each state, the contests that 10 to 12 newsrooms reported winning were matched against the table.
 
 ## Excluded contests
