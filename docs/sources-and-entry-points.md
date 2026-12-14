@@ -52,7 +52,7 @@ Each entry point has a layer. The layer says how a reporter can get the records.
 
 A ready interface is one of two things. It can be an official API or bulk download that returns current records. It can also be a free or paid service run by someone else that serves the records through an interface. A service that is built for AI assistants does not count when an entry point gets its layer. Such services are listed in the tool data.
 
-An entry point goes to the layer with the smallest number that has a path that works. Records requests and press offices are layer 4 by definition. Unidentifiable entry points have no layer.
+An entry point goes to the layer with the smallest number that has a path that works. Records requests and press offices are layer 4 by definition, with one exception. A records request channel is in layer 5 when the records that the stories used from it are closed to the public by law. Unidentifiable entry points have no layer.
 
 The same kind of system can be open in one city and closed in another. Each city’s own entry points therefore get their own layers. A federal entry point has the same layer for every city.
 
